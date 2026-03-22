@@ -1,0 +1,9 @@
+
+menulinks:
+    label: Menu Links
+    view:
+        list: $/ibox/pages/models/menulink/columns.yaml
+        toolbarButtons: create|delete
+    manage:
+        form: $/ibox/pages/models/menulink/fields.yaml
+        recordsPerPage: 10

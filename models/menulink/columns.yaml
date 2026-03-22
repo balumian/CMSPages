@@ -1,0 +1,20 @@
+# ===================================
+#  List Column Definitions
+# ===================================
+
+columns:
+    title:
+        label: Title
+        searchable: true
+    code:
+        label: Code
+    type:
+        label: Type
+    url:
+        label: URL
+    target:
+        label: Target
+    created_at:
+        label: Created on
+        type: timetense
+    

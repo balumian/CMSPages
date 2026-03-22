@@ -1,0 +1,51 @@
+{% set slug = __SELF__.slug %}
+{% set menudata = __SELF__.menudata %}
+
+    {% if(menudata is not empty) %}
+    <!--data-request-success="$(this).trigger('reset')"-->
+    <ul id="{{menudata.code}}" class="menu__list {{menudata.class}}">
+        {% for links in menudata.menulinks %}
+            {% if(links.hidden == 0) %}
+                <li class="menu__item menu__item--play" id="{{links.code}}">
+                    {% if(links.is_parent == 0 and links.is_child ==0) %}
+                    <a href="{{links.type == 'url' ? links.url : links.page }}" target="{{links.target == 1 ? '_blank' : '_self' }}" class="menu__link {{links.class}}">{{links.title}}</a>
+                    {% endif %}
+                    {% if(links.is_parent == 1 and  links.is_child == 0) %}
+                    <a href="javascript:void(0)" class="menu__link {{links.class}}">{{links.title}} <i class="fa fa-angle-down"></i></a>
+                        <ul class="sub-menu">
+                        {% for link in menudata.menulinks %}
+                            {% if(link.hidden == 0) %}
+                            {% if(link.is_child == 1 )  %}
+                                {% if(link.is_parent == 0 and link.parent == links.id)  %}
+                                    <li class="item" id="{{link.code}}">
+                                        <a href="{{link.type == 'url' ? link.url : link.page }}" target="{{link.target == 1 ? '_blank' : '_self' }}" class=" {{link.class}}">{{link.title}}</a>
+                                    </li>
+                                {% endif %}
+                                {% if(link.is_parent == 1 and link.parent == links.id)  %}
+                                    <li class="item" id="{{link.code}}">
+                                        <a href="javascript:void(0)" class="{{link.class}}">{{link.title}}</a>
+                                        <ul class="sub-sub-menu">
+                                        {% for lin in menudata.menulinks %}
+                                        {% if(lin.hidden == 0) %}
+                                            {% if(lin.is_parent == 0 and lin.parent == link.id)  %}
+                                                <li class="item" id="{{lin.code}}">
+                                                    <a href="{{lin.type == 'url' ? lin.url : lin.page }}" target="{{lin.target == 1 ? '_blank' : '_self' }}" class="{{lin.class}}">{{lin.title}}</a>
+                                                </li>
+                                            {% endif %}
+                                         {% endif %}
+                                        {% endfor %}
+                                        </ul>
+                                    </li>
+                                {% endif %}
+                            {% endif %}
+                            {% endif %}
+                        {% endfor %}
+                        </ul>
+                    {% endif %}
+                </li>
+            {% endif %}
+        {% endfor %}
+        <a href="javascript:;" class="btn lang-change language-toggle" data-href="ar">العربية</a>
+    </ul>
+
+    {% endif %}

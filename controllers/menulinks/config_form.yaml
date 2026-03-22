@@ -1,0 +1,31 @@
+# ===================================
+#  Form Behavior Config
+# ===================================
+
+# Record name
+name: Menulink
+
+# Model Form Field configuration
+form: $/ibox/pages/models/menulink/fields.yaml
+
+# Model Class name
+modelClass: Ibox\Pages\Models\Menulink
+
+# Default redirect location
+defaultRedirect: ibox/pages/menulinks
+
+# Create page
+create:
+    title: backend::lang.form.create_title
+    redirect: ibox/pages/menulinks/update/:id
+    redirectClose: ibox/pages/menulinks
+
+# Update page
+update:
+    title: backend::lang.form.update_title
+    redirect: ibox/pages/menulinks
+    redirectClose: ibox/pages/menulinks
+
+# Preview page
+preview:
+    title: backend::lang.form.preview_title

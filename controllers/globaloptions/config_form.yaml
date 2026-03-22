@@ -1,0 +1,31 @@
+# ===================================
+#  Form Behavior Config
+# ===================================
+
+# Record name
+name: Global Option
+
+# Model Form Field configuration
+form: $/ibox/pages/models/globaloption/fields.yaml
+
+# Model Class name
+modelClass: Ibox\Pages\Models\GlobalOption
+
+# Default redirect location
+defaultRedirect: ibox/pages/globaloptions
+
+# Create page
+create:
+    title: backend::lang.form.create_title
+    redirect: ibox/pages/globaloptions/update/:id
+    redirectClose: ibox/pages/globaloptions
+
+# Update page
+update:
+    title: backend::lang.form.update_title
+    redirect: ibox/pages/globaloptions
+    redirectClose: ibox/pages/globaloptions
+
+# Preview page
+preview:
+    title: backend::lang.form.preview_title

@@ -1,0 +1,31 @@
+# ===================================
+#  Form Behavior Config
+# ===================================
+
+# Record name
+name: Page Setting
+
+# Model Form Field configuration
+form: $/ibox/pages/models/pagesetting/fields.yaml
+
+# Model Class name
+modelClass: Ibox\Pages\Models\PageSetting
+
+# Default redirect location
+defaultRedirect: ibox/pages/pagesettings
+
+# Create page
+create:
+    title: backend::lang.form.create_title
+    redirect: ibox/pages/pagesettings/update/:id
+    redirectClose: ibox/pages/pagesettings
+
+# Update page
+update:
+    title: backend::lang.form.update_title
+    redirect: ibox/pages/pagesettings
+    redirectClose: ibox/pages/pagesettings
+
+# Preview page
+preview:
+    title: backend::lang.form.preview_title

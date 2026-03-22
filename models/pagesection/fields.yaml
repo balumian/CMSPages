@@ -1,0 +1,150 @@
+# ===================================
+#  Form Field Definitions
+# ===================================
+
+fields:
+    sec_title:
+        label: Section Title
+        type: text
+        span: auto
+    sec_class:
+        label: Class Name
+        type: text
+        span: auto
+    sec_order:
+        label: Section Order
+        type: number
+        span: auto
+    sec_type:
+        label: Section Type
+        type: dropdown
+        span: auto   
+    sec_template:
+        label: Style Template
+        type: dropdown
+        comment: Befor adding any section make sure to enter relevent content
+        dependsOn: sec_type
+        hidden: true
+        span: auto
+    slider_data:
+        label: Slider List
+        type: dropdown
+        comment: Befor adding any section make sure to enter relevent content
+        dependsOn: sec_type
+        hidden: true
+        span: auto
+    is_carousel:
+        label: Show Carousel
+        type: checkbox
+        comment: Content will be shown in carousel
+        dependsOn: sec_type
+        hidden: true
+    sec_form:
+        label: Select form
+        type: dropdown
+        dependsOn: sec_type
+        hidden: true
+        span: auto
+    html_content:
+        label: Custom Html Section
+        type: repeater
+        prompt: Add New Column
+        dependsOn: sec_type
+        maxItems: 2
+        hidden: true
+        form:
+            fields:
+                title:
+                    label: Title
+                    type: text
+                    size: auto
+                content:
+                    label: Content
+                    type: richeditor
+                    size: huge
+                link_btn:
+                    label: Button Label
+                    type: text
+                    span: auto
+                link:
+                    label: Button Link
+                    type: text
+                    span: auto
+                sec_img:
+                    label: Section Image
+                    type: mediafinder
+                    mode: image
+                    span: auto
+                sec_bg:
+                    label: Background Image
+                    type: mediafinder
+                    mode: image
+                    span: auto
+                img_plc:
+                    label: Image Area
+                    comment: Checked if you want to show section image before content
+                    type: checkbox
+    full_width:
+        label: Full width
+        comment: Made this section full width default it will take 50% of container
+        type: checkbox
+        dependsOn: sec_type
+        hidden: true
+    sec_border:
+        label: Section border
+        comment: Checked to show border in bottom
+        type: checkbox
+        dependsOn: sec_type
+        hidden: true
+    block_title:
+        label: Title
+        type: text
+        size: auto
+        dependsOn: sec_type
+        hidden: true
+    block_content:
+        label: Content
+        type: richeditor
+        size: huge
+        dependsOn: sec_type
+        hidden: true
+    btn_link:
+        label: Button Link
+        type: text
+        span: auto
+        dependsOn: sec_type
+        hidden: true
+    btn_label:
+        label: Button Label
+        type: text
+        span: auto
+        dependsOn: sec_type
+        hidden: true
+    btn_link2:
+        label: Button Link 2
+        type: text
+        span: auto
+        dependsOn: sec_type
+        hidden: true
+    btn_label2:
+        label: Button Label 2
+        type: text
+        span: auto
+        dependsOn: sec_type
+        hidden: true
+    sec_bg:
+        label: Background Image
+        type: mediafinder
+        mode: image
+        span: auto
+        dependsOn: sec_type
+        hidden: true
+    sec_col:
+        label: Display content in two column
+        type: checkbox
+        span: auto
+        dependsOn: sec_type
+        hidden: true
+
+
+

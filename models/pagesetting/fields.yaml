@@ -1,0 +1,83 @@
+fields:
+    title:
+        label: Title
+        type: text
+        span: auto
+    page:
+        label: Slug
+        type: text
+        span: auto
+        disabled: 1
+    meta_title:
+        label: 'Meta Title'
+        type: text
+        tab: Attributes
+        span: auto
+    meta_description:
+        label: 'Meta Description'
+        type: text
+        tab: Attributes
+        span: auto
+    is_hidden:
+        label: 'Hide Page'
+        span: full
+        type: checkbox
+        comment: 'Hidden pages are accessible by logged-in back-end users.'
+    header:
+        label: Header
+        type: checkbox
+        default: true
+        span: auto
+    footer:
+        label: Footer
+        type: checkbox
+        default: true
+        span: auto
+        
+    feature_img:
+        label: 'Feature Image'
+        type: checkbox
+        default: true
+    style_template:
+        label: Style Templates
+        type: dropdown
+        hidden: true
+        dependsOn: feature_img
+        span: auto
+    feature:
+        label: 'Feature image upload'
+        mode: file
+        useCaption: true
+        hidden: true
+        dependsOn: feature_img
+        thumbOptions:
+            mode: crop
+            extension: auto
+        span: auto
+        type: fileupload
+        comment: 'if you want to display feature image activate feature image option'
+    page_title:
+        label: 'Title'
+        type: text
+        dependsOn: feature_img
+        hidden: true
+        span: auto
+    page_sub_title:
+        label: 'Sub Title'
+        type: text
+        dependsOn: feature_img
+        hidden: true
+        span: auto
+    class_name:
+        label: 'Class Name'
+        type: text
+        dependsOn: feature_img
+        hidden: true
+        span: left
+    page_desc:
+        label: 'Description'
+        type: textarea
+        dependsOn: feature_img
+        hidden: true
+        span: right
+    

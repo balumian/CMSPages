@@ -1,0 +1,31 @@
+# ===================================
+#  Form Field Definitions
+# ===================================
+
+fields:
+    title:
+        label: Title
+        type: text
+        span: auto
+        disabled: 1
+
+    code:
+        label: Code
+        type: text
+        span: auto
+        preset:
+            field: title
+            type: slug
+        type: text
+        disabled: 1
+
+    class:
+        label: Class Name
+        type: text
+        span: auto
+
+    is_active:
+        label: Active
+        type: switch
+        span: auto
+    

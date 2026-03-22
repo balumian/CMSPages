@@ -1,0 +1,31 @@
+# ===================================
+#  Form Behavior Config
+# ===================================
+
+# Record name
+name: Footer Option
+
+# Model Form Field configuration
+form: $/ibox/pages/models/footeroption/fields.yaml
+
+# Model Class name
+modelClass: Ibox\Pages\Models\FooterOption
+
+# Default redirect location
+defaultRedirect: ibox/pages/footeroptions
+
+# Create page
+create:
+    title: backend::lang.form.create_title
+    redirect: ibox/pages/footeroptions/update/:id
+    redirectClose: ibox/pages/footeroptions
+
+# Update page
+update:
+    title: backend::lang.form.update_title
+    redirect: ibox/pages/footeroptions
+    redirectClose: ibox/pages/footeroptions
+
+# Preview page
+preview:
+    title: backend::lang.form.preview_title

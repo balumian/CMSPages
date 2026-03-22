@@ -1,0 +1,31 @@
+# ===================================
+#  Form Behavior Config
+# ===================================
+
+# Record name
+name: Page Section
+
+# Model Form Field configuration
+form: $/ibox/pages/models/pagesection/fields.yaml
+
+# Model Class name
+modelClass: Ibox\Pages\Models\PageSection
+
+# Default redirect location
+defaultRedirect: ibox/pages/pagesections
+
+# Create page
+create:
+    title: backend::lang.form.create_title
+    redirect: ibox/pages/pagesections/update/:id
+    redirectClose: ibox/pages/pagesections
+
+# Update page
+update:
+    title: backend::lang.form.update_title
+    redirect: ibox/pages/pagesections
+    redirectClose: ibox/pages/pagesections
+
+# Preview page
+preview:
+    title: backend::lang.form.preview_title

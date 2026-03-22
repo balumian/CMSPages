@@ -1,0 +1,84 @@
+# ===================================
+#  Form Field Definitions
+# ===================================
+
+fields:
+    title:
+        label: Label
+        type: text
+        required: 1
+        span: auto
+    type:
+        label: Type
+        type: dropdown
+        default: page
+        span: auto
+        options:
+            page: Page
+            url: URL
+        required: 1
+    page:
+        label: Select Page
+        type: dropdown
+        dependsOn: type
+    url:
+        label: URL
+        type: text
+        default: /
+        dependsOn: type
+        hidden: true
+ 
+tabs:
+    fields:
+        is_parent:
+            label: Parent
+            type: checkbox
+            comment: Make this field parent
+            tab: Display
+        is_child:
+            label: Allow nested items 
+            comment: Make this link as nested item.
+            type: checkbox
+            default: false
+            span: auto
+            tab: Display
+        parent:
+            label: Select Parent
+            type: dropdown
+            span: auto
+            dependsOn: is_child
+            hidden: true
+            tab: Display
+        hidden:
+            label: Hidden
+            type: checkbox
+            comment: Hide this menu item from appearing on the front-end.
+            default: false
+            tab: Display
+            span: auto
+        orderno:
+            label: Order
+            type: number
+            default: 0 
+            span: auto
+            tab: Display
+        code:
+            label: Code
+            type: text
+            span: auto
+            required: 1
+            preset:
+                field: title
+                type: slug
+            tab: Attribute
+        class:
+            label: Class Name
+            type: text
+            span: auto
+            tab: Attribute
+        target:
+            label: External Link
+            type: checkbox
+            comment: Open links for this menu item in a new window.
+            default: false
+            tab: Attribute

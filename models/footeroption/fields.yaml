@@ -1,0 +1,52 @@
+# ===================================
+#  Form Field Definitions
+# ===================================
+
+fields:
+    class_name:
+        label: Class Name
+        type: text
+        span: auto
+    id_name:
+        label: ID Name
+        type: text
+        span: auto
+    copyright:
+        label: Copyright
+        type: richeditor
+        span: auto
+        size: small
+    innovated:
+        label: Credit to
+        type: richeditor
+        span: auto
+        size: small
+    content:
+        label: Content
+        type: richeditor
+    foo_form:
+        label: Footer Form
+        type: dropdown
+        span: auto
+    display_logo:
+        label: Display Logo
+        type: checkbox
+        comment: Make this footer logo section
+        span: auto
+    social_icons:
+        label: Social links
+        type: checkbox
+        comment: Social Media icons
+        span: auto
+    contactno:
+        label: Call Us
+        type: checkbox
+        comment: Contact no display
+        span: auto
+    
+                
+                    
+                    
+                    
+                    
+        

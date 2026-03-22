@@ -1,0 +1,31 @@
+# ===================================
+#  Form Behavior Config
+# ===================================
+
+# Record name
+name: Cms Page
+
+# Model Form Field configuration
+form: $/ibox/pages/models/cmspage/fields.yaml
+
+# Model Class name
+modelClass: Ibox\Pages\Models\CmsPage
+
+# Default redirect location
+defaultRedirect: ibox/pages/cmspages
+
+# Create page
+create:
+    title: backend::lang.form.create_title
+    redirect: ibox/pages/cmspages/update/:id
+    redirectClose: ibox/pages/cmspages
+
+# Update page
+update:
+    title: backend::lang.form.update_title
+    redirect: ibox/pages/cmspages
+    redirectClose: ibox/pages/cmspages
+
+# Preview page
+preview:
+    title: backend::lang.form.preview_title

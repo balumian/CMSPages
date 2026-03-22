@@ -1,0 +1,8 @@
+pagesections:
+    label: Page Sections
+    view:
+        list: $/ibox/pages/models/pagesection/columns.yaml
+        toolbarButtons: create|delete
+    manage:
+        form: $/ibox/pages/models/pagesection/fields.yaml
+        recordsPerPage: 10

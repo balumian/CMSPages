@@ -1,0 +1,38 @@
+# ===================================
+#  Form Field Definitions
+# ===================================
+
+fields:
+    title:
+        label: Title
+        type: text
+        span: auto
+        required: 1
+    url:
+        label: URL
+        type: text
+        span: auto
+        preset:
+            field: title
+            type: slug
+        type: text
+        required: 1
+        readOnly: 1
+tabs:
+    fields:
+        is_hidden:
+            label: Hidden
+            comment: Hidden pages are accessible by logged-in back-end users.
+            type: checkbox
+            default: false
+            tab: Display
+        meta_title:
+            label: Meta Title
+            type: text
+            tab: Attributes
+            span: auto
+        meta_description:
+            label: Meta Description
+            type: text
+            tab: Attributes
+            span: auto

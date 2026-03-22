@@ -1,0 +1,31 @@
+# ===================================
+#  Form Behavior Config
+# ===================================
+
+# Record name
+name: Menu
+
+# Model Form Field configuration
+form: $/ibox/pages/models/menu/fields.yaml
+
+# Model Class name
+modelClass: Ibox\Pages\Models\Menu
+
+# Default redirect location
+defaultRedirect: ibox/pages/menus
+
+# Create page
+create:
+    title: backend::lang.form.create_title
+    redirect: ibox/pages/menus/update/:id
+    redirectClose: ibox/pages/menus
+
+# Update page
+update:
+    title: backend::lang.form.update_title
+    redirect: ibox/pages/menus
+    redirectClose: ibox/pages/menus
+
+# Preview page
+preview:
+    title: backend::lang.form.preview_title

@@ -1,0 +1,15 @@
+# ===================================
+#  List Column Definitions
+# ===================================
+
+columns:
+    id:
+        label: ID
+        searchable: true
+    sec_title:
+        label: Title
+    sec_type:
+        label: Section Type
+    created_at:
+        label: Created on
+        type: timetense

@@ -1,0 +1,40 @@
+1.0.2:
+    - 'create table ibox_pages_menus'
+    - create_menus_table.php
+    - 'create table ibox_pages_menulinks'
+    - create_menulinks_table.php
+1.0.3:
+    - 'create table ibox_pages_page_settings'
+    - create_page_settings_table.php
+    - 'create table ibox_pages_page_sections'
+    - create_page_sections_table.php
+    - 'create table ibox_pages_footer_options'
+    - create_footer_options_table.php
+    - 'create table ibox_pages_global_options'
+    - create_global_options_table.php
+    - 'Seed ibox_pages_page_settings'
+    - seed.php
+1.0.4:
+    - 'Updated table ibox_pages_page_settings'
+    - builder_table_update_ibox_pages_page_settings.php
+1.0.5:
+    - 'Updated table ibox_pages_page_sections'
+    - builder_table_update_ibox_pages_page_sections.php
+1.0.6:
+    - 'Updated table ibox_pages_page_settings'
+    - builder_table_update_ibox_pages_page_settings_2.php
+1.0.7:
+    - 'Updated table ibox_pages_page_sections'
+    - builder_table_update_ibox_pages_page_sections_2.php
+1.0.8:
+    - 'Updated table ibox_pages_page_sections'
+    - builder_table_update_ibox_pages_page_sections_3.php
+1.0.9:
+    - 'Updated table ibox_pages_page_sections'
+    - builder_table_update_ibox_pages_page_sections_4.php
+1.0.10:
+    - 'Updated table ibox_pages_page_sections'
+    - builder_table_update_ibox_pages_page_sections_5.php
+1.0.11:
+    - 'Updated table ibox_pages_page_settings'
+    - builder_table_update_ibox_pages_page_settings_3.php

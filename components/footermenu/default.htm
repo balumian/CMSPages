@@ -1,0 +1,14 @@
+{% set menudata = __SELF__.menudata %}
+{% if(menudata is not empty) %}
+
+   <ul id="{{menudata.code}}" class=" {{menudata.class}}">
+        {% for links in menudata.menulinks %}
+        {% if(links.hidden == 0) %}
+                <li  id="{{links.code}}">
+                    <a href="{{links.type == 'url' ? links.url : links.page }}" target="{{links.target == 1 ? '_blank' : '_self' }}" class="{{links.class}}">{{links.title}}</a>
+                </li>
+            {% endif %}
+        {% endfor %}
+    </ul>
+
+{% endif %}
